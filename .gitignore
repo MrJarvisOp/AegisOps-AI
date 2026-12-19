@@ -1,0 +1,35 @@
+# Byte-compiled / virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+myenv/
+*.egg-info/
+dist/
+build/
+
+# Test & IDE caches
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+.vscode/*
+!.vscode/extensions.json
+
+# Secrets & local environment
+.env
+.env.*
+!.env.example
+
+# Local SQLite database & WAL artifacts
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+
+# Logs & OS artifacts
+*.log
+Thumbs.db
+Desktop.ini
